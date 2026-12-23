@@ -2,7 +2,7 @@
 
 把词典笔变成电脑的无线语音键盘。按住说话，松开看预览，也能在笔上写小笔记。
 
-**[下载 Windows x64 分享版](https://github.com/FuckLua/PenVibe-Share/releases/download/v2.8.0-share.6/PenVibe-Share-Windows-x64.zip)** · [校验值](https://github.com/FuckLua/PenVibe-Share/releases/download/v2.8.0-share.6/SHA256SUMS.txt) · [反馈问题](https://github.com/FuckLua/PenVibe-Share/issues)
+**[下载 Windows x64 分享版](https://github.com/FuckLua/PenVibe-Share/releases/download/v2.8.0-share.6/PenVibe-Share-Windows-x64.zip)** · [反馈问题](https://github.com/FuckLua/PenVibe-Share/issues)
 
 只需下载 PenVibe-Share-Windows-x64.zip。第三方源码包和 GitHub 自动生成的 Source code 都不是安装包。
 
@@ -19,3 +19,10 @@
 听写在电脑本地完成。可选编程功能需要自己的 Codex 账号和额度，主动提交的内容会发到相应服务。反馈请注明设备批次、系统版本和出错步骤，勿上传配对文件、密钥、个人笔记或使用后的整个目录。
 
 本仓库提供体验版下载。第三方授权见安装包内的 licenses 和各组件目录。[Debian 依赖对应源码](https://github.com/FuckLua/PenVibe-Share/releases/download/v2.8.0-share.6/ThirdParty-Sources.zip) 随同一版本提供，笔端拼音辅助程序源码及构建说明在 licenses/libime 内。
+
+## SHA-256
+
+~~~text
+71f4295bc0ed9ceda33754f9df240495aa7722bae9ff68c28fff2c1171feea70  PenVibe-Share-Windows-x64.zip
+2b12e0ae200dbf5a2bd37973956209de3ae4acb8c14aae6cde749262e0cc0d11  ThirdParty-Sources.zip
+~~~
